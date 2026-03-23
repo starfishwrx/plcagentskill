@@ -1,0 +1,24 @@
+{
+  "name": "gkong",
+  "baseUrl": "https://bbs.gkong.com/",
+  "loginUrl": "https://bbs.gkong.com/",
+  "credentials": {
+    "usernameEnv": "GKONG_USERNAME",
+    "passwordEnv": "GKONG_PASSWORD"
+  },
+  "selectors": {
+    "username": "input[name=\"username\"]",
+    "password": "input[name=\"password\"]",
+    "loginForm": "form[action*=\"passport/verify.aspx\"]",
+    "threadLinks": "a[href*=\"/archive.aspx?id=\"]",
+    "threadSkipTexts": [
+      "查看发帖"
+    ],
+    "threadUrlPattern": "archive\\.aspx\\?id=\\d+",
+    "topicRoot": "#topic",
+    "firstPost": "#topic .content",
+    "replyLink": "#topic a[href^=\"Newcontent.aspx?boardId=\"], #topic a[href^=\"Newcontent.aspx?QuoteId=\"], #topic a[href*=\"Newcontent.aspx?\"]",
+    "replyEditorFrame": "iframe",
+    "replyEditorTextbox": "[contenteditable=\"true\"], textarea"
+  }
+}

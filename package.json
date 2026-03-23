@@ -1,0 +1,19 @@
+{
+  "name": "plcagentskill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenClaw skill for reading the first gkong forum post and preparing a reply draft.",
+  "scripts": {
+    "configure-site": "node scripts/forum-skill.js configure-site",
+    "prepare-topics": "node scripts/forum-skill.js prepare-topics",
+    "show-queue": "node scripts/forum-skill.js show-queue",
+    "open-next": "node scripts/forum-skill.js open-next",
+    "prefill-pending": "node scripts/forum-skill.js prefill-pending",
+    "mark-done": "node scripts/forum-skill.js mark-done",
+    "first-post": "node scripts/forum-skill.js prepare-topics --limit 1 --output output/first-post.json"
+  },
+  "dependencies": {
+    "playwright": "^1.54.2"
+  }
+}

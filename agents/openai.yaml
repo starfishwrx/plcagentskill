@@ -1,0 +1,4 @@
+interface:
+  display_name: "PLC Agent Skill"
+  short_description: "Command-driven forum queue skill with configurable site selectors."
+  default_prompt: "Use $plcagentskill to configure a forum site, prepare a topic queue, open the next reply editor, and manage queue state without submitting."
